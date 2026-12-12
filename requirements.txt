@@ -3,5 +3,6 @@ tensorflow-cpu==2.15.1
 numpy==1.26.4
 pandas==2.2.3
 Pillow==10.4.0
+pyarrow==17.0.0
 streamlit-drawable-canvas-fix
 protobuf==4.25.3
